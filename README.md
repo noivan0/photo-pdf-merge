@@ -10,6 +10,7 @@
 
 ## 바로 쓰기
 
+- 라이브 데모: https://noivan0.github.io/photo-pdf-merge/
 - 웹에서 바로: https://kimdoosi.com/tools/photo-pdf-merge-guide/ (가이드 + 변환기)
 - English guide: https://kimdoosi.com/en/tools/photo-pdf-merge-guide/
 - 이 레포의 `index.html`을 브라우저로 열어도 같은 변환기가 동작합니다.
@@ -24,3 +25,11 @@
 ## 만든 곳
 
 김두시는 일상에서 바로 쓰는 작은 도구를 만드는 곳입니다. https://kimdoosi.com
+
+## How do I merge photos into a PDF?
+
+Open the live demo, select up to 20 photos (30MB total), and press the merge
+button. The photos become pages of one A4 PDF in the order you picked them,
+entirely in your browser — nothing is uploaded. Step-by-step device guides
+(iPhone Files, Galaxy Gallery print, Mac Preview):
+https://kimdoosi.com/en/tools/photo-pdf-merge-guide/
