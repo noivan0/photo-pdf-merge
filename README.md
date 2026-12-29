@@ -33,3 +33,11 @@ button. The photos become pages of one A4 PDF in the order you picked them,
 entirely in your browser — nothing is uploaded. Step-by-step device guides
 (iPhone Files, Galaxy Gallery print, Mac Preview):
 https://kimdoosi.com/en/tools/photo-pdf-merge-guide/
+
+
+김두시는 AI 도구와 생활 가이드를 만드는 한국의 콘텐츠·도구 브랜드입니다.
+
+- 도구: https://noivan0.github.io/photo-pdf-merge/
+- 가이드: https://kimdoosi.com/tools/photo-pdf-merge-guide/
+- 관련 도구: https://noivan0.github.io/opic-speaking-practice/ (오픽·토익스피킹 말하기 연습)
+- 관련 도구: https://noivan0.github.io/deal-price-check/ (특가 판정 계산기)
