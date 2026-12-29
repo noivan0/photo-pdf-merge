@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://noivan0.github.io/photo-pdf-merge/sitemap.xml
